@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2a1018">
+<title>إلى حياة ❤️</title>
+<style>
+:root{--wine:#3a1421;--wine2:#5a2034;--gold:#d9b879;--cream:#f8eee2}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:Tahoma,Arial,sans-serif;background:radial-gradient(ellipse at 50% 0%,#633044 0,#28121c 55%,#130b10 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.17;background:repeating-linear-gradient(90deg,transparent 0 55px,#b8875b 56px,transparent 58px 115px)}
+.page{display:none;min-height:100vh;padding:28px 16px;align-items:center;justify-content:center;position:relative}
+.page.active{display:flex}
+.panel{width:min(680px,100%);text-align:center;padding:28px 22px;border:1px solid #b98c5b88;border-radius:22px;background:linear-gradient(145deg,#3c1b29ee,#1b1018f2);box-shadow:0 18px 55px #0008}
+.kicker{color:var(--gold);letter-spacing:2px;font-size:12px}
+h1,h2{color:#f6dfbd;font-weight:500}
+h1{font-size:clamp(27px,6vw,42px);margin:12px 0}
+p{line-height:2}
+button{border:1px solid var(--gold);background:linear-gradient(135deg,#b58a52,#e2c58e);color:#321621;border-radius:999px;padding:13px 24px;font-size:16px;font-weight:bold;cursor:pointer;margin:8px}
+button:active{transform:scale(.98)}
+.envelope{width:min(330px,85vw);height:205px;margin:26px auto 18px;position:relative;background:linear-gradient(145deg,#6b2d43,#351522);border:1px solid var(--gold);border-radius:9px;box-shadow:0 18px 30px #0007;display:grid;place-items:center;cursor:pointer}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#8c4c5c 50%,transparent 51%),linear-gradient(35deg,transparent 49%,#8c4c5c 50%,transparent 51%);opacity:.8}
+.seal{z-index:1;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#f1dba7,#9b713e);color:#6a2537;font-size:28px;box-shadow:0 4px 15px #0007;border:2px solid #e5c991}
+#passwordInput{width:min(260px,100%);padding:14px;border:1px solid var(--gold);border-radius:12px;background:#170e14;color:#fff;text-align:center;font-size:20px;letter-spacing:5px}
+.error{color:#ffb3b3;min-height:24px}
+.letter{white-space:pre-line;text-align:right;line-height:2.15;font-size:17px;color:#f6eadc}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.gallery img{width:100%;height:220px;object-fit:cover;border-radius:13px;border:1px solid #c49b65aa;background:#24141c}
+.date{font-size:clamp(25px,6vw,40px);color:var(--gold);direction:ltr}
+.counter{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin:22px 0}
+.unit{min-width:88px;padding:13px 10px;border:1px solid #b98c5b88;border-radius:13px;background:#160d14}
+.unit b{display:block;font-size:25px;color:var(--gold);direction:ltr}
+.unit small{color:#e9d6bd}
+.rose{font-size:48px;letter-spacing:8px}
+@media(max-width:420px){.gallery img{height:165px}.panel{padding:23px 16px}.letter{font-size:16px}}
+</style>
+</head>
+<body>
+<section class="page active" id="cover">
+ <div class="panel">
+  <div class="kicker">رسالة صغيرة… ومشاعر كبيرة</div>
+  <div class="envelope" onclick="showPage('password')" role="button" aria-label="افتحي الظرف"><div class="seal">❤</div></div>
+  <h1>يا حياة… عملتلك مفاجأة</h1>
+  <p>إلك وحدك 💌</p>
+  <button onclick="showPage('password')">افتحي الظرف</button>
+ </div>
+</section>
+<section class="page" id="password">
+ <div class="panel">
+  <div class="kicker">قبل ما تفتحي الرسالة</div><h1>في كلمة سر صغيرة ❤️</h1>
+  <p>اكتبي التاريخ اللي إلو مكانة خاصة</p>
+  <input id="passwordInput" inputmode="numeric" autocomplete="off" placeholder="••••••••" maxlength="8">
+  <div class="error" id="passwordError"></div>
+  <button onclick="checkPassword()">افتحي الرسالة</button>
+ </div>
+</section>
+<section class="page" id="letter">
+ <div class="panel">
+  <div class="kicker">من القلب</div><h1>إلى حياة ❤️</h1>
+  <div class="letter">حياة حبيبتي، أنا بدي قلك شوية كلام بقلبي…
+
+يا حياة، إنتِ بني آدمة عظيمة، يعني عنجد إنتِ مو قمرييي… إنتِ أميرتي وبحطك تاج عراسي. أنا معك كتير بكون مبسوط، حياة بقوى بقوتك وبضعف بضعفك.
+
+كل الكلام الحلو قليل بحقك، ووجودك بحياتي إلو معنى كبير. بتمنى تضل أيامك مليانة فرح وراحة، وتحققي كل شي بتتمنيه. الله يخليلي ياكي يا عيوني، وما يحرمني منك يا روحي.
+
+بموت عليكييي… إيييي، أدمنتكك، يا بنتيي يا طفلتي المدللة إنتيي ❤️</div>
+  <button onclick="showPage('gallery')">كمّلي المفاجأة</button>
+ </div>
+</section>
+<section class="page" id="gallery">
+ <div class="panel"><div class="kicker">لحظات إلها مكان بالقلب</div><h1>ذكرياتنا 📸</h1><p>كل صورة وراها حكاية حلوة</p>
+ <div class="gallery">
+  <img src="https://i.postimg.cc/jjQvsF80/5517B7D0-97A8-4525-A981-B89A9AAFD4C0.jpg" alt="ذكرى 1">
+  <img src="https://i.postimg.cc/FKgG9BPN/71514cef-bf5c-425b-888f-ee28784b955e.jpg" alt="ذكرى 2">
+  <img src="https://i.postimg.cc/cJMTsbDN/a032c42d-b662-4106-b9df-376d8a0c0615.jpg" alt="ذكرى 3">
+  <img src="https://i.postimg.cc/LsBvHbyd/BC24DB10-845F-4DEC-8668-29F9011094FE.jpg" alt="ذكرى 4">
+  <img src="https://i.postimg.cc/TPqQR4kG/f17c561e-4ddc-4a46-bba1-ad2919d5a36d.jpg" alt="ذكرى 5">
+  <img src="https://i.postimg.cc/cJMTsbDW/IMG-5703.png" alt="ذكرى 6">
+  <img src="https://i.postimg.cc/mrNVb5mn/IMG-5750.jpg" alt="ذكرى 7">
+  <img src="https://i.postimg.cc/wBcF6Gwn/IMG-5751.jpg" alt="ذكرى 8">
+  <img src="https://i.postimg.cc/nLYTHP3g/IMG-6505.jpg" alt="ذكرى 9">
+  <img src="https://i.postimg.cc/25FTzK0J/IMG-7225.jpg" alt="ذكرى 10">
+  <img src="https://i.postimg.cc/q7XQk511/IMG-7226.png" alt="ذكرى 11">
+  <img src="https://i.postimg.cc/26kG37JN/IMG-9272.png" alt="ذكرى 12">
+ </div><button onclick="showPage('date')">تاريخنا</button>
+ </div>
+</section>
+<section class="page" id="date">
+ <div class="panel"><div class="kicker">من يوم بلشت حكايتنا</div><h1>23 يوليو 2022</h1><div class="date">23 / 07 / 2022</div>
+ <div class="counter" id="counter"></div><p>وكل يوم بيضيف ذكرى جديدة ❤️</p><button onclick="showPage('second')">في ظرف تاني إلك</button>
+ </div>
+</section>
+<section class="page" id="second">
+ <div class="panel"><div class="kicker">رسالة ثانية</div><div class="envelope" onclick="showPage('final')" role="button"><div class="seal">❤</div></div><h1>لسّا في كلمة أخيرة</h1><button onclick="showPage('final')">افتحي الظرف</button></div>
+</section>
+<section class="page" id="final">
+ <div class="panel"><div class="rose">🌹 💗 🌹</div><h1>يا حياة، الله يديم الضحكة بقلبك</h1><p>شكراً على كل ذكرى حلوة… وإن شاء الله الجاي أحلى وأجمل.</p><div class="rose">🌹 ❤️ 🌹</div><button onclick="showPage('cover')">من البداية</button></div>
+</section>
+<script>
+function showPage(id){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ const target=document.getElementById(id);
+ if(target){target.classList.add('active');window.scrollTo(0,0);}
+}
+function checkPassword(){
+ const value=document.getElementById('passwordInput').value.trim();
+ if(value==='2372022'){document.getElementById('passwordError').textContent='';showPage('letter');}
+ else{document.getElementById('passwordError').textContent='الكلمة مو صحيحة، جرّبي مرة تانية';}
+}
+document.getElementById('passwordInput').addEventListener('keydown',e=>{if(e.key==='Enter')checkPassword();});
+function updateCounter(){
+ const start=new Date(2022,6,23);
+ const now=new Date();
+ let years=now.getFullYear()-start.getFullYear();
+ let months=now.getMonth()-start.getMonth();
+ let days=now.getDate()-start.getDate();
+ if(days<0){months--;days+=new Date(now.getFullYear(),now.getMonth(),0).getDate();}
+ if(months<0){years--;months+=12;}
+ const hours=now.getHours(), minutes=now.getMinutes(), seconds=now.getSeconds();
+ document.getElementById('counter').innerHTML=
+ `<div class="unit"><b>${years}</b><small>سنة</small></div><div class="unit"><b>${months}</b><small>شهر</small></div><div class="unit"><b>${days}</b><small>يوم</small></div><div class="unit"><b>${hours}</b><small>ساعة</small></div><div class="unit"><b>${minutes}</b><small>دقيقة</small></div><div class="unit"><b>${seconds}</b><small>ثانية</small></div>`;
+}
+updateCounter();setInterval(updateCounter,1000);
+</script>
+</body></html>
